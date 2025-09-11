@@ -1,0 +1,11 @@
+/*style.css*/
+body{
+    background-color: antiquewhite;
+    color:red;
+    margin:0px;
+    padding:0px;
+    display:flex;
+    justify-content: center;
+    align-items: baseline;
+    height:100vh;
+}
